@@ -1,0 +1,28 @@
+Final Project
+Khushi Prajapati
+A20550037
+=================================
+Region: us-east-2
+Tag checked: module-12
+
+PASS: 1 AMI tagged module-11-template | required=1, actual=1
+
+PASS: 1 DynamoDB Table tagged module-12 | required=1, actual=1
+
+PASS: 1 item present in DynamoDB table | required=1, actual=1
+
+PASS: 0 RDS Snapshots | required=0, actual=0
+
+PASS: 0 RDS subnet groups | required=0, actual=0
+
+PASS: 1 Security Groups tagged module-12 | required=1, actual=1
+
+PASS: HTTP check returns HTTP 200 | required=1, actual=1
+
+PASS: 3 EC2 instances tagged module-12 | required=3, actual=3
+
+PASS: 3 subnets tagged module-12 | required=3, actual=3
+
+PASS: 1 Auto Scaling Group tagged module-12 | required=1, actual=1
+
+grandTotal=10/10

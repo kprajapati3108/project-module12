@@ -1,0 +1,5 @@
+aws_region          = "us-east-2"
+instance_type       = "t3.micro"
+item_tag            = "module-12"
+item_tag_template   = "module-11-template"
+dynamodb_table_name = "module-12-entries"
